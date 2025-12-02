@@ -1,0 +1,11 @@
+<svg aria-hidden="true" style="position: absolute; width: 0; height: 0; overflow: hidden;" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<symbol id="icon-logo" viewBox="0 0 32 32">
+<path fill="#fee148" style="fill: var(--color1, #fee148)" d="M21.647 2.824h2.824v29.176h-2.824v-29.176z"></path>
+<path fill="#6dcdea" style="fill: var(--color2, #6dcdea)" d="M0 32h2.824v-21.096l-2.824 2.823v18.272z"></path>
+<path fill="#fee148" style="fill: var(--color1, #fee148)" d="M7.529 2.824h7.529v29.176h4.706v-7.529h-2.824v-1.883h2.824v-1.883h-2.824v-1.883h2.824v-1.883h-2.824v-1.883h2.824v-1.883h-2.824v-1.883h2.824v-1.883h-2.824v-1.883h2.824v-1.883h-2.824v-1.883h2.824v-3.763h-12.235v2.824z"></path>
+<path fill="#fee148" style="fill: var(--color1, #fee148)" d="M28.235 9.963l-1.883 1.883v20.154h5.647v-18.273l-3.765-3.765z"></path>
+<path fill="#6dcdea" style="fill: var(--color2, #6dcdea)" d="M4.706 32h8.471v-27.294h-8.471v27.294zM8 7.529h1.883v1.883h-1.883s0-1.883 0-1.883zM8 11.294h1.883v1.883h-1.883s0-1.883 0-1.883zM8 15.059h1.883v1.883h-1.883s0-1.883 0-1.883zM8 18.824h1.883v1.883h-1.883s0-1.883 0-1.883zM8 22.588h1.883v1.883h-1.883s0-1.883 0-1.883zM8 26.353h1.883v1.883h-1.883s0-1.883 0-1.883z"></path>
+</symbol>
+</defs>
+</svg>
